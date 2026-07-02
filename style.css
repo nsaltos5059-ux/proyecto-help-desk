@@ -1,0 +1,50 @@
+/* 1. Configuración del Design System */
+:root {
+    --primary-color: #007bff;
+    --secondary-color: #6c757d;
+    --danger-color: #dc3545;
+    --success-color: #28a745;
+    --warning-color: #ffc107;
+    --font-base: 'Segoe UI', Tahoma, sans-serif;
+}
+
+* {
+    box-sizing: border-box; /* Regla de box-sizing requerida */
+}
+
+body {
+    font-family: var(--font-base);
+    padding: 20px;
+}
+
+/* 2. Desarrollo de Componentes */
+
+/* Botones */
+.btn { padding: 10px 20px; border: none; border-radius: 4px; cursor: pointer; }
+.btn-primary { background: var(--primary-color); color: white; }
+.btn-secondary { background: var(--secondary-color); color: white; }
+.btn-danger { background: var(--danger-color); color: white; }
+.btn:hover { opacity: 0.8; }
+
+/* Formularios */
+input, select {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 100%;
+}
+input:focus { border-color: var(--primary-color); box-shadow: 0 0 5px rgba(0,123,255,0.5); }
+
+/* Tarjetas (Cards) */
+.card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+/* Alertas (Badges) */
+.badge { padding: 5px 10px; border-radius: 12px; font-size: 12px; color: white; }
+.badge-alta { background: var(--danger-color); }
+.badge-baja { background: var(--success-color); }
