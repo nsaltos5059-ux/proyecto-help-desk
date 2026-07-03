@@ -2,35 +2,35 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Design System - Help Desk</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Sistema Help Desk</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <nav class="navbar">
+        <div class="logo">Help Desk Pro</div>
+        <ul class="nav-links">
+            <li><a href="#">Dashboard</a></li>
+            <li><a href="#">Reportar Ticket</a></li>
+        </ul>
+    </nav>
 
-    <h1>UI Kit: Sistema de Gestión de Incidentes</h1>
-
-    <!-- Sección de Botones -->
-    <section>
-        <h2>Botones</h2>
-        <button class="btn btn-primary">Primario</button>
-        <button class="btn btn-secondary">Secundario</button>
-        <button class="btn btn-danger">Peligro</button>
-    </section>
-
-    <!-- Sección de Formulario -->
-    <section>
-        <h2>Formularios</h2>
-        <input type="text" placeholder="Descripción del ticket">
-    </section>
-
-    <!-- Sección de Tarjeta -->
-    <section>
-        <h2>Tarjetas</h2>
-        <div class="card">
-            <h3>Ticket #101</h3>
-            <p>Estado: <span class="badge badge-alta">Alta</span></p>
-        </div>
-    </section>
-
+    <main class="container">
+        <section class="card">
+            <h2>Gestión de Incidentes</h2>
+            <table class="responsive-table">
+                <thead>
+                    <tr><th>ID</th><th>Asunto</th><th>Prioridad</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>101</td>
+                        <td>Falla de Red</td>
+                        <td><span class="badge badge-alta">Alta</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
 </body>
 </html>
